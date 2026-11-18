@@ -1,0 +1,19 @@
+src/views/nodes/resultsFilesNode.ts
+  s_43629f45933aee::t_7640bcceec1464 159,183
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.52-trip",
+  "base_commit_sha": "f4afe7d2f6907e0d2ed0daae006cabeaa5aa24f6",
+  "prompts": {},
+  "sessions": {
+    "s_43629f45933aee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ec94-c5ae-7c10-9350-33806bef3c00",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "vlwl李文利 <liwl@trip.com>"
+    }
+  }
+}
