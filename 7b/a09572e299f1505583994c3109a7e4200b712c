@@ -1,0 +1,40 @@
+src/views/nodes/__tests__/resultsCommitsNode.test.ts
+  s_46a9dff0ccf38e::t_dfc338d1e812c6 49-51,163-166
+  s_46a9dff0ccf38e::t_7554150d5bab6e 58
+  s_46a9dff0ccf38e::t_45cbde7fe0f011 1-48,52-57,59-162,167-173
+package.nls.zh-tw.json
+  s_46a9dff0ccf38e::t_c0bbad4039bece 2037
+package.nls.zh-cn.json
+  s_46a9dff0ccf38e::t_c0bbad4039bece 2037
+package.json
+  s_46a9dff0ccf38e::t_c0bbad4039bece 2086-2092,2098,2105
+package.nls.json
+  s_46a9dff0ccf38e::t_c0bbad4039bece 2048
+src/config.ts
+  s_46a9dff0ccf38e::t_c0bbad4039bece 855,868
+package.nls.es.json
+  s_46a9dff0ccf38e::t_c0bbad4039bece 2037
+src/views/nodes/resultsCommitsNode.ts
+  s_46a9dff0ccf38e::t_c0bbad4039bece 113-116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.52-trip",
+  "base_commit_sha": "7ba09572e299f1505583994c3109a7e4200b712c",
+  "prompts": {},
+  "humans": {
+    "h_85b6b174cf5c2b": {
+      "author": "vlwl李文利 <liwl@trip.com>"
+    }
+  },
+  "sessions": {
+    "s_46a9dff0ccf38e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed39-b333-71c2-a504-5ed274fec9b1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "vlwl李文利 <liwl@trip.com>"
+    }
+  }
+}
